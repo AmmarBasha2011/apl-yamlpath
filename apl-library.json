@@ -3,7 +3,7 @@
  "package": "yamlpath",
  "version": "1.0.0",
  "title": "مكتبة yamlpath للغة APL",
- "description": "مكتبة yamlpath للغة APL. كلمات عربية للغة APL تلف حزمة yamlpath.",
+ "description": "تعديل قيم YAML ودمجها بمحدّدات مسار بأسماء عربية: المسارات والفروق.",
  "entry": "yamlpath_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
